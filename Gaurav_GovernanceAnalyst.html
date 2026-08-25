@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaurav Govind — Supplier Governance Analyst, Macquarie</title>
+<meta name="description" content="A self-assessment against the Supplier Governance Analyst selection criteria, prepared in the format of a service provider assessment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#161A1F;
+  --ink-2:#3F4750;
+  --ink-3:#6B7681;
+  --paper:#F5F6F7;
+  --card:#FFFFFF;
+  --rule:#D8DCDF;
+  --slate:#2C3E50;
+  --met:#2F6B4F;
+  --partial:#8A6420;
+  --gap:#8C3B36;
+  --met-bg:#E8F0EB;
+  --partial-bg:#F5EEDF;
+  --gap-bg:#F5E7E6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Source Sans 3",system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-0.02em;margin:0}
+p{margin:0 0 1em}
+a{color:var(--slate)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* ---------- masthead ---------- */
+.masthead{background:var(--ink);color:#EDEFF1;padding:56px 0 44px;border-bottom:5px solid var(--slate)}
+.docmeta{
+  font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:0.09em;
+  text-transform:uppercase;color:#98A3AD;
+  display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:30px;
+  border-bottom:1px solid #2E353D;padding-bottom:14px;
+}
+.masthead h1{font-size:clamp(34px,6vw,58px);color:#fff;margin-bottom:6px}
+.masthead .sub{
+  font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:0.13em;
+  text-transform:uppercase;color:#B7C0C8;margin-bottom:26px;
+}
+.thesis{font-size:clamp(18px,2.4vw,21px);color:#D9DEE3;max-width:66ch;margin-bottom:26px}
+.thesis strong{color:#fff;font-weight:600}
+.idline{
+  font-family:"JetBrains Mono",monospace;font-size:12px;color:#98A3AD;
+  display:flex;flex-wrap:wrap;gap:6px 20px;
+}
+.idline a{color:#C9D1D8}
+
+/* ---------- sections ---------- */
+section{padding:60px 0;border-bottom:1px solid var(--rule)}
+.eyebrow{
+  font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:0.12em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:12px;
+}
+h2{font-size:clamp(25px,3.6vw,34px);margin-bottom:14px}
+.lede{font-size:18.5px;color:var(--ink-2);max-width:70ch;margin-bottom:34px}
+
+/* ---------- register ---------- */
+.register{display:flex;flex-direction:column;gap:14px}
+.row{
+  background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--rule);
+  padding:20px 22px;
+}
+.row.met{border-left-color:var(--met)}
+.row.partial{border-left-color:var(--partial)}
+.row.gap{border-left-color:var(--gap)}
+.rowtop{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.crit{font-weight:600;font-size:17.5px;max-width:60ch}
+.crit .ref{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ink-3);margin-right:9px}
+.rating{
+  font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:0.09em;
+  text-transform:uppercase;padding:4px 10px;white-space:nowrap;font-weight:600;
+}
+.rating.met{background:var(--met-bg);color:var(--met)}
+.rating.partial{background:var(--partial-bg);color:var(--partial)}
+.rating.gap{background:var(--gap-bg);color:var(--gap)}
+.row p{margin:0 0 8px;color:var(--ink-2);font-size:16.5px}
+.row p:last-child{margin-bottom:0}
+.evid{
+  font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ink-3);
+  border-top:1px dashed var(--rule);padding-top:9px;margin-top:12px;
+}
+
+/* ---------- evidence cards ---------- */
+.evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.ev{background:var(--card);border:1px solid var(--rule);padding:22px}
+.ev .tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);margin-bottom:9px}
+.ev h3{font-size:19px;margin-bottom:9px;letter-spacing:-0.01em}
+.ev p{font-size:16px;color:var(--ink-2);margin-bottom:10px}
+.ev ul{margin:0 0 12px;padding-left:18px;font-size:15.5px;color:var(--ink-2)}
+.ev li{margin-bottom:5px}
+.ev a{font-family:"JetBrains Mono",monospace;font-size:12.5px}
+
+/* ---------- findings callout ---------- */
+.findings{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--slate);padding:26px 26px 10px}
+.finding{border-bottom:1px solid var(--rule);padding-bottom:18px;margin-bottom:18px}
+.finding:last-child{border-bottom:none}
+.finding h3{font-size:18px;margin-bottom:7px}
+.finding p{font-size:16.5px;color:var(--ink-2);margin-bottom:0}
+
+/* ---------- ninety ---------- */
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.phase{background:var(--card);border:1px solid var(--rule);padding:20px}
+.phase .when{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:0.08em;color:var(--slate);font-weight:600;margin-bottom:9px}
+.phase h3{font-size:17px;margin-bottom:8px}
+.phase p{font-size:15.5px;color:var(--ink-2);margin:0}
+
+/* ---------- close ---------- */
+.close{background:var(--ink);color:#E7EAED;border-bottom:none}
+.close h2{color:#fff}
+.close p{color:#C4CBD1;max-width:66ch;font-size:18px}
+.contact{display:flex;flex-wrap:wrap;gap:12px 26px;font-family:"JetBrains Mono",monospace;font-size:13.5px;margin-top:26px}
+.contact a{color:#fff;text-decoration-color:#5C6873}
+.note{font-size:13.5px;color:#8B959E;margin-top:30px;border-top:1px solid #2E353D;padding-top:16px;max-width:70ch}
+
+a:focus-visible,summary:focus-visible{outline:2.5px solid var(--slate);outline-offset:3px}
+.masthead a:focus-visible,.close a:focus-visible{outline-color:#fff}
+
+@media(max-width:640px){
+  body{font-size:16px}
+  section{padding:44px 0}
+  .masthead{padding:38px 0 32px}
+  .row{padding:17px 18px}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="docmeta">
+      <span>Ref&nbsp;&nbsp;GG-SGA-2026</span>
+      <span>Role&nbsp;&nbsp;Supplier Governance Analyst</span>
+      <span>Division&nbsp;&nbsp;Corporate Operations Group</span>
+      <span>Prepared&nbsp;&nbsp;August 2026</span>
+    </div>
+    <h1>Gaurav Govind</h1>
+    <div class="sub">Governance, Risk &amp; Controls — Sydney, NSW</div>
+    <p class="thesis">Rather than assert that I'm a good fit, I've assessed myself against your five selection criteria using the same method I'd apply to a service provider: <strong>a stated rating, the evidence behind it, and the gaps recorded rather than omitted.</strong></p>
+    <div class="idline">
+      <span>Full working rights in Australia</span>
+      <a href="https://github.com/gaurav221199">github.com/gaurav221199</a>
+      <a href="https://www.linkedin.com/in/gauravgovind99/">linkedin.com/in/gauravgovind99</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Context</div>
+    <h2>The framework is built. The work now is running it.</h2>
+    <p class="lede">CPS 230 took effect on 1 July 2025, and the transitional window for pre-existing service provider arrangements closed on 1 July 2026 — seven weeks ago. The updated CPS 230 and CPG 230 commenced the same day.</p>
+    <p style="max-width:70ch;color:var(--ink-2)">That shifts the centre of gravity for a supplier governance function. The contract remediation push is behind it; what remains is permanent and high-volume: maintaining the material service provider register, monitoring material arrangements on an ongoing basis for performance, control effectiveness and contractual compliance, running due diligence on new arrangements at the same standard, and reporting to the Board on compliance with the service provider management policy.</p>
+    <p style="max-width:70ch;color:var(--ink-2)">That is throughput work with a low tolerance for sloppiness — assessments that hold up, evidence that's traceable, registers that stay current, and findings written so a risk specialist, a sourcing lead and a business owner all read them the same way. It's the reason a role like this sits at the 1–2 year mark, and it's the work I've been doing on my own time for the past year.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Assessment against selection criteria</div>
+    <h2>Five criteria, rated</h2>
+    <p class="lede">Ratings are mine and deliberately conservative. One is recorded as a gap.</p>
+
+    <div class="register">
+
+      <div class="row partial">
+        <div class="rowtop">
+          <div class="crit"><span class="ref mono">C-01</span>1–2 years in risk, governance, compliance, audit, finance or legal, with a strong interest in financial services</div>
+          <div class="rating partial">Partially met</div>
+        </div>
+        <p>15 months at Cognizant as an Operations Analyst on a US banking technology account, working vendor-supported applications. Not a risk-titled role — I'm not going to claim otherwise — but the work was control execution under ITIL change management: processing around 45 change requests a month across 8 in-scope banking applications, applying risk categorisation, verifying approvals and confirming rollback plans before production release.</p>
+        <p>I returned 12% of change submissions to requesters ahead of CAB review for insufficient test evidence or missing approvals. That is a control operating as designed, and it's the same judgment a due diligence reviewer applies to a supplier's evidence pack: decide whether what's in front of you is sufficient, and send it back when it isn't.</p>
+        <p>Records I maintained in ServiceNow were relied on in two internal audit and client assurance reviews during my tenure. Financial services interest isn't aspirational: banking technology at Cognizant, and every substantive project I've built since sits under APRA standards.</p>
+        <div class="evid">Evidence — Cognizant Jul 2022–May 2023 · CIRMP (ADI payment systems) · CPS 234 gap assessment (superannuation fund) · TPRM (APRA-regulated insurer)</div>
+      </div>
+
+      <div class="row met">
+        <div class="rowtop">
+          <div class="crit"><span class="ref mono">C-02</span>Strong analytical and problem-solving skills, attention to detail, ability to interpret and communicate information clearly</div>
+          <div class="rating met">Met</div>
+        </div>
+        <p>My third-party assessment of Atlassian Cloud for a fictional APRA-regulated insurer covers 54 CAIQ v4 controls across 12 domains, backed by a 39-item evidence log where each item is reliability-rated A/B/C and forward-mapped to the findings it supports. Sixteen findings carry inherent and residual ratings, owners and target dates.</p>
+        <p>Three judgments from that engagement are the ones I'd point an interviewer to:</p>
+        <ul style="margin:0 0 10px;padding-left:19px;color:var(--ink-2);font-size:16.5px">
+          <li>Data residency governs where data is <em>stored</em>, not where it's <em>accessed</em> — support engineers in offshore jurisdictions can reach data pinned to Sydney. Commonly missed, and material to any offshoring assessment.</li>
+          <li>A single 24-hour incident notification clause satisfies CPS 234, CPS 230 and the NDB scheme at once — which makes it the highest-leverage item to take into a contract negotiation.</li>
+          <li>Eight controls I couldn't verify from public sources became a defined evidence gate for procurement to clear before signature, rather than being written up as an assessment failure.</li>
+        </ul>
+        <p>The same work is delivered three ways: a working-level assessment workbook, a two-page executive summary, and a one-page scorecard for the procurement file.</p>
+        <div class="evid">Evidence — TPRM engagement TPRM-2026-001, full artefact set on GitHub</div>
+      </div>
+
+      <div class="row met">
+        <div class="rowtop">
+          <div class="crit"><span class="ref mono">C-03</span>Effective interpersonal and communication skills, building relationships across a broad range of stakeholders</div>
+          <div class="rating met">Met</div>
+        </div>
+        <p>Every deliverable I've built is written for a named audience — risk teams, legal and compliance, procurement, and Board or risk committee readers — because a finding that only its author understands doesn't get remediated.</p>
+        <p>In practice: at Cognizant I worked across requesters, approvers and CAB, and returning a change to a requester is a conversation before it's a control. At Shaver Shop I'm the first point of contact across a 200+ SKU range, translating technical specifications for non-technical buyers, separating user error from genuine hardware faults, and carrying the ones that qualify through as supplier warranty claims — an ordinary job, but the daily skill is explaining a technical position to someone who doesn't share your vocabulary and needs to act on it.</p>
+        <div class="evid">Evidence — Board-level executive summaries across four engagements · Cognizant CAB workflow · Shaver Shop Aug 2023–present</div>
+      </div>
+
+      <div class="row gap">
+        <div class="rowtop">
+          <div class="crit"><span class="ref mono">C-04</span>Experience using artificial intelligence, automation tools or technology solutions to improve processes, efficiency or delivery outcomes</div>
+          <div class="rating gap">Gap — disclosed</div>
+        </div>
+        <p>I've used AI tools as a drafting aid on my portfolio work. I haven't built process automation, and I'm not going to dress the first thing up as the second on an application for a governance role.</p>
+        <p>What I do bring is the input that makes automation worth building: my assessments are already structured as repeatable processes — scoped domains, controls tied to specific evidence IDs, findings tracked inherent-to-residual — which is the groundwork an automated register or reporting pipeline needs. My technical base is Power BI, SQL and Excel, plus Python and Java from Cognizant's analyst training. This is the criterion I'd expect to be developing in the role, not demonstrating on arrival.</p>
+        <div class="evid">Evidence — structured control workbooks and findings registers; no automation artefact to cite</div>
+      </div>
+
+      <div class="row met">
+        <div class="rowtop">
+          <div class="crit"><span class="ref mono">C-05</span>Ability to work independently while contributing within a collaborative team, managing multiple priorities</div>
+          <div class="rating met">Met</div>
+        </div>
+        <p>At Cognizant I handled around 18 tickets per shift as one of 10 analysts on a follow-the-sun roster, sustaining 96% SLA attainment across P1–P3 incidents against 30-minute P1 response and 8-hour P2 resolution targets, working under segregation-of-duties and least-privilege constraints on client systems. Handover-dependent work in a distributed team, at volume.</p>
+        <p>Independently: six full engagements built end to end alongside full-time retail work — scoping, evidence collection, assessment, findings and Board reporting, with nobody assigning the deadlines.</p>
+        <div class="evid">Evidence — Cognizant follow-the-sun roster · six self-directed engagements, Jan–Aug 2026</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Supporting evidence</div>
+    <h2>Four engagements that map to this role</h2>
+    <p class="lede">All scenario-based and self-directed, built on public-source material, with fictional clients clearly identified as such in every repository. Full artefacts and limitations are published.</p>
+
+    <div class="evidence">
+
+      <div class="ev">
+        <div class="tag">Directly on point</div>
+        <h3>Third-Party Risk Assessment — Atlassian Cloud</h3>
+        <p>A full TPRM engagement on a global SaaS provider for a fictional APRA-regulated insurer, against CSA CAIQ v4, CPS 234, CPS 230 and the Privacy Act 1988.</p>
+        <ul>
+          <li>54 controls assessed; 39 evidence items reliability-rated</li>
+          <li>16 findings, inherent and residual, with owners and dates</li>
+          <li>12 contractual provisions drafted and traced to specific paragraphs</li>
+          <li>7 inherent High findings reduce to 0 residual High once executed</li>
+          <li>Outcome: approve with conditions</li>
+        </ul>
+        <p style="font-size:15.5px">This is the supplier lifecycle end to end — due diligence, materiality judgment, contractual requirements, risk-rated findings and ongoing monitoring recommendations.</p>
+        <a href="https://github.com/gaurav221199">View repository →</a>
+      </div>
+
+      <div class="ev">
+        <div class="tag">CPS 230 · Operational resilience</div>
+        <h3>Critical Infrastructure Risk Management Program</h3>
+        <p>An all-hazards CIRMP for a mid-tier ADI's payment systems asset, integrating SoCI Act hazard vectors with CPS 230.</p>
+        <ul>
+          <li>16 risks scored inherent to residual</li>
+          <li>Asset assessed against ASD Essential Eight ML-0 to ML-2</li>
+          <li>Board-attested annual report with a 30/90/180-day roadmap</li>
+        </ul>
+        <p style="font-size:15.5px">Critical operations, tolerance levels and Board accountability — the operational resilience half of CPS 230 that supplier governance sits inside.</p>
+        <a href="https://github.com/gaurav221199">View repository →</a>
+      </div>
+
+      <div class="ev">
+        <div class="tag">Assessment discipline</div>
+        <h3>APRA CPS 234 Gap Assessment — Superannuation Fund</h3>
+        <p>An independent gap assessment across six control domains, testing design and operating effectiveness through evidence review.</p>
+        <ul>
+          <li>Material weaknesses identified and rated</li>
+          <li>CPS 234 workbook with RAG maturity scoring</li>
+          <li>Board reporting aligned to ISO 31000 and Three Lines of Defence</li>
+        </ul>
+        <p style="font-size:15.5px">Assessing a regulated entity against a prudential standard — the mirror image of assessing a provider against your framework.</p>
+        <a href="https://github.com/gaurav221199">View repository →</a>
+      </div>
+
+      <div class="ev">
+        <div class="tag">Control environments</div>
+        <h3>ISO 27001 ISMS &amp; SOC 2 Type 1 Readiness</h3>
+        <p>A complete ISMS build for a fictional healthcare client, and an independent SOC 2 Type 1 readiness review of 65 controls against the Trust Services Criteria.</p>
+        <ul>
+          <li>Statement of Applicability, risk register, treatment plan, asset register</li>
+          <li>22 risk-rated findings; 82% control reuse demonstrated ISO 27001 to SOC 2</li>
+          <li>90-day remediation plan with executive summary</li>
+        </ul>
+        <p style="font-size:15.5px">Why this matters here: suppliers submit ISO 27001 certificates and SOC 2 reports as assurance. I've built both from the inside, so I know what a certificate does and doesn't cover.</p>
+        <a href="https://github.com/gaurav221199">View repository →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Limitations</div>
+    <h2>What I'd want you to weigh</h2>
+    <p class="lede">Any assessment that reports no adverse findings isn't an assessment. Here are mine.</p>
+
+    <div class="findings">
+      <div class="finding">
+        <h3>No paid third-party risk experience</h3>
+        <p>My TPRM work is self-directed. It's rigorous and the full artefact set is published for you to judge, but it hasn't been through a real risk committee, a real vendor pushing back on a clause, or a real relationship manager who wants the arrangement approved by Friday. I'd expect to be calibrated in the first few months.</p>
+      </div>
+      <div class="finding">
+        <h3>No prior role inside an APRA-regulated entity</h3>
+        <p>I know the standards well and I've worked banking technology, but not from inside a regulated entity's obligations. Framework knowledge is not the same as knowing how a specific institution has chosen to implement it.</p>
+      </div>
+      <div class="finding">
+        <h3>ISO 27001 Lead Auditor is training, not certification</h3>
+        <p>Completed through GRC Mastery. It's training, and I list it that way. Certified: Qualys VMDR, Microsoft AZ-900, ISACA IT Risk Fundamentals.</p>
+      </div>
+      <div class="finding">
+        <h3>Non-linear background</h3>
+        <p>Mechanical engineering undergraduate, then IT operations, then a Master of Information Systems Management &amp; Business Analytics at Macquarie University, alongside retail work in Sydney while building this portfolio. The through-line is controlled process and evidence, but it isn't a straight line and I won't pretend it is.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">If appointed</div>
+    <h2>First 90 days</h2>
+    <p class="lede">Written from outside, so treat it as an indication of how I'd approach the work rather than a plan I expect to survive contact.</p>
+    <div class="phases">
+      <div class="phase">
+        <div class="when">DAYS 1–30</div>
+        <h3>Learn the framework as implemented</h3>
+        <p>Read the Service Provider Risk Management Framework, the register and recent assessments as they actually exist — not as I'd assume from the standard. Meet relationship managers and risk specialists. Take on due diligence reviews under supervision and get my judgment calibrated against how the team already rates things.</p>
+      </div>
+      <div class="phase">
+        <div class="when">DAYS 31–60</div>
+        <h3>Carry volume</h3>
+        <p>Own onboarding and due diligence reviews end to end at the team's standard. Take on monitoring cycles for a portfolio of arrangements. Get to the point where my working papers need no rework before review.</p>
+      </div>
+      <div class="phase">
+        <div class="when">DAYS 61–90</div>
+        <h3>Improve something small</h3>
+        <p>By now I'd know where the friction is — a reporting pack that's assembled by hand, an evidence chase that repeats every cycle. Pick one, propose a fix, build it. That's also how I'd close the gap I recorded under C-04.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#8B959E">Contact</div>
+    <h2>Happy to walk through any of it</h2>
+    <p>Every engagement referenced here is public, including the limitations sections. If a specific assessment decision is worth testing in an interview, the working papers are there to test it against.</p>
+    <div class="contact">
+      <a href="mailto:gauravwork2211@gmail.com">gauravwork2211@gmail.com</a>
+      <a href="tel:+61414286567">+61 414 286 567</a>
+      <a href="https://github.com/gaurav221199">GitHub</a>
+      <a href="https://www.linkedin.com/in/gauravgovind99/">LinkedIn</a>
+      <span>Sydney, NSW · Full working rights</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
